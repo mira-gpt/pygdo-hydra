@@ -1,0 +1,2 @@
+module_hydra = "Hydra"
+msg_hydra_ping_sent = "Hydra resource sample sent."
