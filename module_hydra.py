@@ -7,6 +7,9 @@ from gdo.net.GDT_Url import GDT_Url
 class module_hydra(GDO_Module):
     """Hydra client: periodically reports this host to one Hydra server."""
 
+    def gdo_licenses(self) -> dict[str, str]:
+        return {'MIT': 'LICENSE'}
+
     def gdo_module_config(self) -> list[GDT]:
         return [
             GDT_Url('hydra_server_url').reachable().external().internal().not_null(),
